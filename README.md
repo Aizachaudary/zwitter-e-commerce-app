@@ -1,16 +1,16 @@
-# zwitter_app
+# Zwitter — AI Virtual Try-On Clothing App
 
-A new Flutter project.
+A full-stack Flutter e-commerce app for a clothing brand, featuring AI-powered virtual try-on so users can see how clothes look on them before buying.
 
-## Getting Started
+## Features
+- Splash screen, login, and full shopping flow (catalog, product detail, search, filters)
+- Cart and checkout with order details
+- **AI virtual try-on**: 3D body scanning and an avatar-based fitting system, so users can preview clothing on a personalized virtual avatar
+- Virtual wardrobe screen to manage try-on outfits
 
-This project is a starting point for a Flutter application.
+## Tech stack
+- **Flutter / Dart** — cross-platform mobile app
+- Custom camera + 3D scanning integration for avatar creation
+- Product catalog, cart, and order management built in Dart
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Project structure
